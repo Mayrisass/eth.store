@@ -79,3 +79,5 @@ require (
 	gopkg.in/yaml.v2 v2.4.0 // indirect
 	rsc.io/tmplfunc v0.0.3 // indirect
 )
+
+replace golang.org/x/crypto v0.42.0 => patch.socket.dev/gopatch/c39248a8-cce3-4b7f-a687-436c0d7bdb07 v0.42.0-socketpatch.1
